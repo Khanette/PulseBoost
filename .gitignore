@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Temporary / OS files
+.dotnet_home/
+.nuget_cache/
+Thumbs.db
+Desktop.ini
+*.log
